@@ -9,3 +9,4 @@ https://blog.csdn.net/redenval/article/details/80069779#comments_13036542
 https://blog.csdn.net/suifeng3051/article/details/53992560 系统架构
 https://zhuanlan.zhihu.com/p/113554606 china mirro
 https://docs.oracle.com/en/   oracle
+https://blog.csdn.net/u012114090/article/details/80611456 中间件就是app应用服务器
