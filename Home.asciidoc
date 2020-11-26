@@ -15,3 +15,28 @@ https://www.ibm.com/developerworks/cn/linux/l-cn-nfs/ ibm nfsNFS 文件系统源
 https://github.com/jech/dht dht imprent
 https://github.com/mwarning/KadNode/tree/master/src kad dht
 https://www.zhihu.com/question/28235205 软件是如何连接上DHT网络的？
+https://blog.csdn.net/gantleman/article/details/77747063 DHT应用于区块链
+https://blog.csdn.net/blockchain_lemon/article/details/82731360 玩转这5大分布式存储平台，Facebook也能在区块链上跑起来！
+https://www.jianshu.com/p/ea322f256c24 聊聊分布式散列表（DHT）的原理
+https://blog.csdn.net/mergerly/article/details/7989281 P2P中DHT网络介绍
+https://blog.csdn.net/liweisnake/article/details/9207919 DHT网络爬虫的实现
+https://blog.csdn.net/hudaiqian/article/details/1484796 Chord代码分析（一）
+https://www.cnblogs.com/clnchanpin/p/7234263.html Chord算法实现具体
+https://blog.csdn.net/hudaiqian/article/details/1485250 Chord实现代码分析（一）
+http://codemacro.com/2013/05/19/crawl-dht/ P2P中DHT网络爬虫
+https://www.v2ex.com/t/663209 如何基于 DHT 网络构想一套匿名聊天协议或方法
+https://dl.21ic.com/download/dht-338210.html 基于DHT的物联网分布式发现系统
+http://www.elecfans.com/blockchain/951974.html 基于去中心化的DHT的优劣势分析
+http://cea.ceaj.org/CN/abstract/abstract33908.shtml 基于DHT的P2P系统负载均衡算法
+https://shhz.hznu.edu.cn/c/2011-07-20/263753.shtml 基于DHT的对等云存储系统解决方案
+https://shuwoom.com/?p=721 P2P技术是什么
+https://zhuanlan.zhihu.com/p/136231395 深入理解 IPFS - 分层架构总览
+https://www.zte.com.cn/china/about/magazine/zte-communications/2009/6/cn_596/178847.html 基于名的平坦路由
+https://www.zte.com.cn/china/about/magazine/zte-communications/2009/6/cn_596/178843.html 基于网络编码的无线网络路由协议
+
+
+https://blog.51cto.com/1085858/1949772 源码安装samba-4.6.5
+https://www.cnblogs.com/lienhua34/archive/2012/03/18/2405081.html samba源代码安装以及环境配置
+https://blog.csdn.net/fuzhiyu1985/article/details/100525860 nfs-ganesha 编译选项
+https://blog.csdn.net/liqingbing12/article/details/101291238 NFS-Ganesha
+https://blog.csdn.net/zlarm/article/details/79131732 NFS-Ganesha 安装部署及测试
