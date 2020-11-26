@@ -14,3 +14,4 @@ https://blog.csdn.net/yazhouren/article/details/53155458
 https://www.ibm.com/developerworks/cn/linux/l-cn-nfs/ ibm nfsNFS 文件系统源代码剖析
 https://github.com/jech/dht dht imprent
 https://github.com/mwarning/KadNode/tree/master/src kad dht
+https://www.zhihu.com/question/28235205 软件是如何连接上DHT网络的？
